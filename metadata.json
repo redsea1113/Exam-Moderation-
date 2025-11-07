@@ -1,0 +1,5 @@
+{
+  "name": "V4  Exam Moderation Assistant",
+  "description": "An application for instructors to moderate exams by analyzing their alignment with course learning outcomes (CLOs), course descriptions, and content using AI. Upload your PDF documents to get started.",
+  "requestFramePermissions": []
+}
